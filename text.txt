@@ -1,0 +1,298 @@
+Perfect.
+We’ll design this properly for **Indian swing trading (NSE stocks)** and your current scanner structure.
+
+This will be a **complete institutional-grade blueprint**, but clean and implementable.
+
+---
+
+# 🏗️ FULL ARCHITECTURE
+
+```
+Market Data → Feature Engine → Regime Classifier
+          ↓
+     Regime-Specific LightGBM
+          ↓
+ Probability Calibration
+          ↓
+   Expectancy Calculation
+          ↓
+   Half-Kelly Position Size
+          ↓
+        Trade Decision
+```
+
+---
+
+# 📊 1️⃣ OPTIMIZED FEATURE LIST (For Indian Markets)
+
+Keep 25–35 features. No junk.
+
+## 🟢 Trend Features
+
+* EMA20 > EMA50 (binary)
+* EMA50 > EMA200 (binary)
+* SuperTrend direction
+* ADX (14)
+* Trend R² (30-day regression)
+* Close distance from EMA20 (%)
+* Close distance from SuperTrend (%)
+
+---
+
+## 🔵 Momentum Features
+
+* RSI (14)
+* RSI slope (5-day)
+* MACD histogram
+* ROC (10)
+* Stochastic K
+* Momentum percentile (1Y ranking)
+
+---
+
+## 🟡 Volatility Features
+
+* ATR %
+* ATR percentile (1Y)
+* Bollinger bandwidth
+* Volatility expansion (ATR today / ATR 5-day avg)
+* Gap %
+
+---
+
+## 🟣 Relative Strength
+
+* RS vs NIFTY (ratio)
+* RS slope
+* Sector index strength
+* Volume ratio (today / 20-day avg)
+* OBV slope
+
+---
+
+## 🟠 Market Context (Very Important)
+
+For each stock row, also attach:
+
+* NIFTY trend (EMA alignment)
+* NIFTY ADX
+* NIFTY ATR %
+* India VIX percentile (if available)
+
+This prevents trading against market.
+
+---
+
+# 🧭 2️⃣ REGIME CLASSIFICATION
+
+Use simple logic first:
+
+```python
+def classify_regime(row):
+    if row["ATR_pct"] > 5:
+        return "HighVol"
+    elif row["ADX"] > 25 and row["Trend_R2"] > 0.75:
+        return "StrongTrend"
+    else:
+        return "Sideways"
+```
+
+Later you can train ML regime classifier.
+
+---
+
+### Trade Only In:
+
+* StrongTrend
+* LowVolTrend
+
+Avoid:
+
+* Sideways
+* HighVol random chop
+
+---
+
+# 🤖 3️⃣ LIGHTGBM TRAINING STRUCTURE
+
+For each regime:
+
+```python
+from lightgbm import LGBMClassifier
+
+model = LGBMClassifier(
+    n_estimators=400,
+    learning_rate=0.03,
+    max_depth=6,
+    num_leaves=31,
+    subsample=0.8,
+    colsample_bytree=0.8,
+    random_state=42
+)
+
+model.fit(X_train, y_train)
+```
+
+Target:
+
+* 1 = T1 hit before stop
+* 0 = Stop hit first
+
+Important:
+Use **walk-forward split**, not random split.
+
+---
+
+# 🔄 4️⃣ WALK-FORWARD VALIDATION (CRITICAL)
+
+Do NOT randomly shuffle.
+
+Use:
+
+| Train     | Test |
+| --------- | ---- |
+| 2021–2022 | 2023 |
+| 2022–2023 | 2024 |
+
+This mimics live trading.
+
+If performance collapses in forward test → overfitting.
+
+---
+
+# 🎯 5️⃣ PROBABILITY CALIBRATION
+
+```python
+from sklearn.calibration import CalibratedClassifierCV
+
+calibrated = CalibratedClassifierCV(model, method='isotonic')
+calibrated.fit(X_train, y_train)
+```
+
+Now:
+`predict_proba()` = real probability.
+
+---
+
+# 🧮 6️⃣ EXPECTANCY FILTER
+
+Before entering:
+
+```python
+p = probability
+rr = reward_risk_ratio
+
+EV = (p * rr) - (1 - p)
+```
+
+Trade only if:
+
+* p ≥ 0.55
+* EV ≥ 0.01 (1%)
+* Regime != Sideways
+* Market aligned
+
+---
+
+# 💰 7️⃣ HALF-KELLY POSITION SIZING
+
+```python
+def half_kelly(p, rr):
+    q = 1 - p
+    f = ((rr * p) - q) / rr
+    return max(min(f * 0.5, 0.10), 0)  # cap at 10%
+```
+
+Capital allocation tiers:
+
+| Probability | Position Size |
+| ----------- | ------------- |
+| < 50%       | 0%            |
+| 55%         | 3–4%          |
+| 60%         | 5–6%          |
+| 65%+        | 8–10%         |
+
+---
+
+# 📉 8️⃣ OVERFITTING PREVENTION CHECKLIST
+
+You must:
+
+✔ Use 2+ years data
+✔ Use walk-forward validation
+✔ Limit features < 40
+✔ Avoid tuning hyperparameters endlessly
+✔ Check feature importance stability
+✔ Ensure similar performance across years
+
+If 2023 works but 2024 collapses → model not robust.
+
+---
+
+# 📈 9️⃣ WHAT PERFORMANCE YOU SHOULD EXPECT
+
+Realistic goals:
+
+| Metric       | Target              |
+| ------------ | ------------------- |
+| Win Rate     | 55–62%              |
+| Avg R:R      | 1:2 minimum         |
+| EV           | +1.5% to +3%        |
+| Max Drawdown | < 25%               |
+| CAGR         | 30–50% (compounded) |
+
+Anything higher consistently is likely overfit.
+
+---
+
+# 🏦 10️⃣ CAPITAL GROWTH SIMULATION (Concept)
+
+If:
+
+* Win rate = 58%
+* R:R = 1:2
+* Avg Kelly fraction = 4%
+
+Then geometric growth becomes exponential.
+
+Small edge × proper sizing = massive long-term growth.
+
+---
+
+# 🚨 Important Psychological Warning
+
+Upgrading model increases:
+
+* Volatility of equity curve
+* Temporary drawdowns
+* Emotional pressure
+
+You must stick to system.
+
+---
+
+# 🎯 FINAL ADVICE FOR YOU
+
+Since you're already advanced:
+
+Start in this order:
+
+1️⃣ Build dataset
+2️⃣ Add regime filter
+3️⃣ Replace logistic with LightGBM
+4️⃣ Add calibration
+5️⃣ Add half-Kelly
+6️⃣ Backtest 2 full years
+7️⃣ Paper trade 2–3 months
+8️⃣ Then deploy real capital
+
+---
+
+If you want next, I can:
+
+* Write a clean project folder structure
+* Give full starter code template
+* Show example backtest logic
+* Or design a simplified MVP version for faster launch
+
+Tell me which one you want.

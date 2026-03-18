@@ -1,0 +1,542 @@
+2026-02-22 21:32:46  INFO      =======================================================
+2026-02-22 21:32:46  INFO      TRAINING STARTED
+2026-02-22 21:32:46  INFO      =======================================================
+2026-02-22 21:32:46  INFO      Building watchlist  [source='both']
+2026-02-22 21:32:46  ERROR     access_token.txt not found.
+2026-02-22 21:43:41  INFO      Access token found: /Users/deepu/Documents/finalstocks/access_token.txt
+2026-02-22 21:43:47  INFO      =======================================================
+2026-02-22 21:43:47  INFO      TRAINING STARTED
+2026-02-22 21:43:47  INFO      Building watchlist  [source='both']
+2026-02-22 21:43:47  INFO      Access token found: /Users/deepu/Documents/finalstocks/access_token.txt
+2026-02-22 21:43:48  ERROR     Holdings fetch failed: 401 Client Error: Unauthorized for url: https://api.upstox.com/v2/portfolio/long-term-holdings
+2026-02-22 21:43:48  ERROR     Positions fetch failed: 401 Client Error: Unauthorized for url: https://api.upstox.com/v2/portfolio/short-term-positions
+2026-02-22 21:43:48  WARNING     No portfolio symbols found (empty account or API error)
+2026-02-22 21:43:49  INFO        NSE NIFTY100: fetched 101 constituents
+2026-02-22 21:43:49  INFO        Combined: 0 portfolio + 101 Nifty100 = 101 unique
+2026-02-22 21:43:49  INFO        Capping 101 → 50 stocks
+2026-02-22 21:43:49  INFO        Final watchlist: 50 stocks
+2026-02-22 21:43:49  INFO      Stocks to train: 50
+2026-02-22 21:43:49  INFO      Training ABB...
+2026-02-22 21:43:50  INFO        ABB: 717 rows | positive rate = 17.6%
+2026-02-22 21:43:51  ERROR     Training failed for ABB: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:43:51  INFO      Training ADANIENSOL...
+2026-02-22 21:43:52  INFO        ADANIENSOL: 594 rows | positive rate = 27.4%
+2026-02-22 21:43:53  ERROR     Training failed for ADANIENSOL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:43:53  INFO      Training ADANIENT...
+2026-02-22 21:43:53  INFO        ADANIENT: 718 rows | positive rate = 17.7%
+2026-02-22 21:43:54  ERROR     Training failed for ADANIENT: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:43:54  INFO      Training ADANIGREEN...
+2026-02-22 21:43:55  INFO        ADANIGREEN: 718 rows | positive rate = 25.8%
+2026-02-22 21:43:56  ERROR     Training failed for ADANIGREEN: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:43:56  INFO      Training ADANIPORTS...
+2026-02-22 21:43:56  INFO        ADANIPORTS: 718 rows | positive rate = 18.5%
+2026-02-22 21:43:57  ERROR     Training failed for ADANIPORTS: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:43:57  INFO      Training ADANIPOWER...
+2026-02-22 21:43:57  INFO        ADANIPOWER: 718 rows | positive rate = 29.2%
+2026-02-22 21:43:58  ERROR     Training failed for ADANIPOWER: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:43:58  INFO      Training AMBUJACEM...
+2026-02-22 21:43:59  INFO        AMBUJACEM: 718 rows | positive rate = 13.4%
+2026-02-22 21:44:00  ERROR     Training failed for AMBUJACEM: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:00  INFO      Training APOLLOHOSP...
+2026-02-22 21:44:00  INFO        APOLLOHOSP: 718 rows | positive rate = 7.8%
+2026-02-22 21:44:01  ERROR     Training failed for APOLLOHOSP: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:01  INFO      Training ASIANPAINT...
+2026-02-22 21:44:02  INFO        ASIANPAINT: 718 rows | positive rate = 4.3%
+2026-02-22 21:44:03  ERROR     Training failed for ASIANPAINT: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:03  INFO      Training DMART...
+2026-02-22 21:44:04  INFO        DMART: 717 rows | positive rate = 16.5%
+2026-02-22 21:44:05  ERROR     Training failed for DMART: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:05  INFO      Training AXISBANK...
+2026-02-22 21:44:06  INFO        AXISBANK: 718 rows | positive rate = 6.8%
+2026-02-22 21:44:07  ERROR     Training failed for AXISBANK: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:07  INFO      Training BAJAJ-AUTO...
+2026-02-22 21:44:08  INFO        BAJAJ-AUTO: 718 rows | positive rate = 18.0%
+2026-02-22 21:44:09  ERROR     Training failed for BAJAJ-AUTO: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:09  INFO      Training BAJFINANCE...
+2026-02-22 21:44:10  INFO        BAJFINANCE: 718 rows | positive rate = 13.1%
+2026-02-22 21:44:11  ERROR     Training failed for BAJFINANCE: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:11  INFO      Training BAJAJFINSV...
+2026-02-22 21:44:12  INFO        BAJAJFINSV: 718 rows | positive rate = 8.6%
+2026-02-22 21:44:13  ERROR     Training failed for BAJAJFINSV: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:13  INFO      Training BAJAJHLDNG...
+2026-02-22 21:44:14  INFO        BAJAJHLDNG: 718 rows | positive rate = 19.4%
+2026-02-22 21:44:14  ERROR     Training failed for BAJAJHLDNG: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:14  INFO      Training BAJAJHFL...
+2026-02-22 21:44:15  INFO        BAJAJHFL: 334 rows | positive rate = 11.1%
+2026-02-22 21:44:15  ERROR     Training failed for BAJAJHFL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:15  INFO      Training BANKBARODA...
+2026-02-22 21:44:16  INFO        BANKBARODA: 718 rows | positive rate = 16.4%
+2026-02-22 21:44:17  ERROR     Training failed for BANKBARODA: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:17  INFO      Training BEL...
+2026-02-22 21:44:17  INFO        BEL: 718 rows | positive rate = 24.8%
+2026-02-22 21:44:18  ERROR     Training failed for BEL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:18  INFO      Training BPCL...
+2026-02-22 21:44:19  INFO        BPCL: 718 rows | positive rate = 18.7%
+2026-02-22 21:44:20  ERROR     Training failed for BPCL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:20  INFO      Training BHARTIARTL...
+2026-02-22 21:44:21  INFO        BHARTIARTL: 718 rows | positive rate = 10.3%
+2026-02-22 21:44:22  ERROR     Training failed for BHARTIARTL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:22  INFO      Training BOSCHLTD...
+2026-02-22 21:44:22  INFO        BOSCHLTD: 718 rows | positive rate = 14.1%
+2026-02-22 21:44:23  ERROR     Training failed for BOSCHLTD: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:23  INFO      Training BRITANNIA...
+2026-02-22 21:44:25  INFO        BRITANNIA: 718 rows | positive rate = 6.3%
+2026-02-22 21:44:26  ERROR     Training failed for BRITANNIA: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:26  INFO      Training CGPOWER...
+2026-02-22 21:44:28  INFO        CGPOWER: 718 rows | positive rate = 25.5%
+2026-02-22 21:44:29  ERROR     Training failed for CGPOWER: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:29  INFO      Training CANBK...
+2026-02-22 21:44:30  INFO        CANBK: 718 rows | positive rate = 19.6%
+2026-02-22 21:44:31  ERROR     Training failed for CANBK: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:31  INFO      Training CHOLAFIN...
+2026-02-22 21:44:31  INFO        CHOLAFIN: 718 rows | positive rate = 18.9%
+2026-02-22 21:44:32  ERROR     Training failed for CHOLAFIN: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-22 21:44:32  INFO      Training CIPLA...
+2026-02-23 07:58:04  INFO      Access token found: /Users/deepu/Documents/finalstocks/access_token.txt
+2026-02-23 07:58:17  INFO      =======================================================
+2026-02-23 07:58:17  INFO      TRAINING STARTED
+2026-02-23 07:58:17  INFO      Building watchlist  [source='both']
+2026-02-23 07:58:17  INFO      Access token found: /Users/deepu/Documents/finalstocks/access_token.txt
+2026-02-23 07:58:18  INFO        Portfolio symbols (33): ['AADHARHFC', 'ALOKINDS', 'AWFIS', 'BAJAJHFL', 'DWARKESH', 'EPACK', 'FEDERALBNK', 'GAIL', 'GREENPOWER', 'HDFCBANK', 'IDEA', 'INDUSTOWER', 'IRFC', 'JPPOWER', 'LTF', 'M&M', 'MARKSANS', 'NBCC', 'PCBL', 'RECLTD', 'RENUKA', 'RPOWER', 'RVNL', 'SCILAL', 'SILVERIETF', 'SJVN', 'SOUTHBANK', 'SUZLON', 'TATASTEEL', 'TEJASNET', 'TMCV', 'TRIVENI', 'YESBANK']
+2026-02-23 07:58:19  INFO        NSE NIFTY100: fetched 101 constituents
+2026-02-23 07:58:19  INFO        Combined: 33 portfolio + 101 Nifty100 = 127 unique
+2026-02-23 07:58:19  INFO        Capping 127 → 50 stocks
+2026-02-23 07:58:19  INFO        Final watchlist: 50 stocks
+2026-02-23 07:58:19  INFO      Stocks to train: 50
+2026-02-23 07:58:19  INFO      Training AADHARHFC...
+2026-02-23 07:58:20  INFO        AADHARHFC: 418 rows | positive rate = 20.8%
+2026-02-23 07:58:21  ERROR     Training failed for AADHARHFC: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:21  INFO      Training ALOKINDS...
+2026-02-23 07:58:21  INFO        ALOKINDS: 718 rows | positive rate = 33.8%
+2026-02-23 07:58:22  ERROR     Training failed for ALOKINDS: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:22  INFO      Training AWFIS...
+2026-02-23 07:58:22  INFO        AWFIS: 408 rows | positive rate = 30.1%
+2026-02-23 07:58:23  ERROR     Training failed for AWFIS: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:23  INFO      Training BAJAJHFL...
+2026-02-23 07:58:23  INFO        BAJAJHFL: 334 rows | positive rate = 11.1%
+2026-02-23 07:58:24  ERROR     Training failed for BAJAJHFL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:24  INFO      Training DWARKESH...
+2026-02-23 07:58:24  INFO        DWARKESH: 718 rows | positive rate = 21.0%
+2026-02-23 07:58:25  ERROR     Training failed for DWARKESH: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:25  INFO      Training EPACK...
+2026-02-23 07:58:26  INFO        EPACK: 488 rows | positive rate = 37.5%
+2026-02-23 07:58:26  ERROR     Training failed for EPACK: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:26  INFO      Training FEDERALBNK...
+2026-02-23 07:58:27  INFO        FEDERALBNK: 718 rows | positive rate = 13.1%
+2026-02-23 07:58:28  ERROR     Training failed for FEDERALBNK: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:28  INFO      Training GAIL...
+2026-02-23 07:58:29  INFO        GAIL: 718 rows | positive rate = 17.1%
+2026-02-23 07:58:30  ERROR     Training failed for GAIL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:30  INFO      Training GREENPOWER...
+2026-02-23 07:58:30  INFO        GREENPOWER: 718 rows | positive rate = 35.0%
+2026-02-23 07:58:31  ERROR     Training failed for GREENPOWER: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:31  INFO      Training HDFCBANK...
+2026-02-23 07:58:31  INFO        HDFCBANK: 718 rows | positive rate = 3.9%
+2026-02-23 07:58:32  ERROR     Training failed for HDFCBANK: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:32  INFO      Training IDEA...
+2026-02-23 07:58:33  INFO        IDEA: 718 rows | positive rate = 42.1%
+2026-02-23 07:58:34  ERROR     Training failed for IDEA: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:34  INFO      Training INDUSTOWER...
+2026-02-23 07:58:34  INFO        INDUSTOWER: 718 rows | positive rate = 28.8%
+2026-02-23 07:58:35  ERROR     Training failed for INDUSTOWER: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:35  INFO      Training IRFC...
+2026-02-23 07:58:36  INFO        IRFC: 718 rows | positive rate = 28.0%
+2026-02-23 07:58:37  ERROR     Training failed for IRFC: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:37  INFO      Training JPPOWER...
+2026-02-23 07:58:37  INFO        JPPOWER: 718 rows | positive rate = 37.5%
+2026-02-23 07:58:38  ERROR     Training failed for JPPOWER: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:38  INFO      Training LTF...
+2026-02-23 07:58:39  INFO        LTF: 718 rows | positive rate = 23.0%
+2026-02-23 07:58:39  ERROR     Training failed for LTF: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:39  INFO      Training M&M...
+2026-02-23 07:58:40  INFO        M&M: 718 rows | positive rate = 17.8%
+2026-02-23 07:58:41  ERROR     Training failed for M&M: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:41  INFO      Training MARKSANS...
+2026-02-23 07:58:41  INFO        MARKSANS: 718 rows | positive rate = 35.0%
+2026-02-23 07:58:42  ERROR     Training failed for MARKSANS: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:42  INFO      Training NBCC...
+2026-02-23 07:58:43  INFO        NBCC: 718 rows | positive rate = 35.1%
+2026-02-23 07:58:43  ERROR     Training failed for NBCC: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:43  INFO      Training PCBL...
+2026-02-23 07:58:44  INFO        PCBL: 717 rows | positive rate = 34.2%
+2026-02-23 07:58:45  ERROR     Training failed for PCBL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:45  INFO      Training RECLTD...
+2026-02-23 07:58:45  INFO        RECLTD: 718 rows | positive rate = 30.2%
+2026-02-23 07:58:46  ERROR     Training failed for RECLTD: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:46  INFO      Training RENUKA...
+2026-02-23 07:58:46  INFO        RENUKA: 718 rows | positive rate = 22.0%
+2026-02-23 07:58:47  ERROR     Training failed for RENUKA: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:47  INFO      Training RPOWER...
+2026-02-23 07:58:48  INFO        RPOWER: 716 rows | positive rate = 40.6%
+2026-02-23 07:58:49  ERROR     Training failed for RPOWER: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:49  INFO      Training RVNL...
+2026-02-23 07:58:49  INFO        RVNL: 718 rows | positive rate = 34.7%
+2026-02-23 07:58:50  ERROR     Training failed for RVNL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:50  INFO      Training SCILAL...
+2026-02-23 07:58:50  INFO        SCILAL: 449 rows | positive rate = 31.6%
+2026-02-23 07:58:51  ERROR     Training failed for SCILAL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:51  INFO      Training SILVERIETF...
+2026-02-23 07:58:51  INFO        SILVERIETF: 698 rows | positive rate = 20.1%
+2026-02-23 07:58:53  ERROR     Training failed for SILVERIETF: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:53  INFO      Training SJVN...
+2026-02-23 07:58:53  INFO        SJVN: 718 rows | positive rate = 36.6%
+2026-02-23 07:58:54  ERROR     Training failed for SJVN: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:54  INFO      Training SOUTHBANK...
+2026-02-23 07:58:54  INFO        SOUTHBANK: 718 rows | positive rate = 27.6%
+2026-02-23 07:58:55  ERROR     Training failed for SOUTHBANK: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:55  INFO      Training SUZLON...
+2026-02-23 07:58:56  INFO        SUZLON: 718 rows | positive rate = 37.3%
+2026-02-23 07:58:57  ERROR     Training failed for SUZLON: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:57  INFO      Training TATASTEEL...
+2026-02-23 07:58:57  INFO        TATASTEEL: 718 rows | positive rate = 13.5%
+2026-02-23 07:58:58  ERROR     Training failed for TATASTEEL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:58  INFO      Training TEJASNET...
+2026-02-23 07:58:58  INFO        TEJASNET: 718 rows | positive rate = 25.3%
+2026-02-23 07:58:59  ERROR     Training failed for TEJASNET: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:58:59  INFO      Training TMCV...
+2026-02-23 07:59:00  INFO        TMCV: 47 rows | positive rate = 68.1%
+2026-02-23 07:59:00  ERROR     Training failed for TMCV: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:00  INFO      Training TRIVENI...
+2026-02-23 07:59:00  INFO        TRIVENI: 718 rows | positive rate = 28.0%
+2026-02-23 07:59:01  ERROR     Training failed for TRIVENI: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:01  INFO      Training YESBANK...
+2026-02-23 07:59:01  INFO        YESBANK: 718 rows | positive rate = 24.4%
+2026-02-23 07:59:02  ERROR     Training failed for YESBANK: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:02  INFO      Training ABB...
+2026-02-23 07:59:03  INFO        ABB: 717 rows | positive rate = 17.6%
+2026-02-23 07:59:04  ERROR     Training failed for ABB: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:04  INFO      Training ADANIENSOL...
+2026-02-23 07:59:04  INFO        ADANIENSOL: 594 rows | positive rate = 27.4%
+2026-02-23 07:59:05  ERROR     Training failed for ADANIENSOL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:05  INFO      Training ADANIENT...
+2026-02-23 07:59:05  INFO        ADANIENT: 718 rows | positive rate = 17.7%
+2026-02-23 07:59:06  ERROR     Training failed for ADANIENT: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:06  INFO      Training ADANIGREEN...
+2026-02-23 07:59:06  INFO        ADANIGREEN: 718 rows | positive rate = 25.8%
+2026-02-23 07:59:07  ERROR     Training failed for ADANIGREEN: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:07  INFO      Training ADANIPORTS...
+2026-02-23 07:59:07  INFO        ADANIPORTS: 718 rows | positive rate = 18.5%
+2026-02-23 07:59:08  ERROR     Training failed for ADANIPORTS: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:08  INFO      Training ADANIPOWER...
+2026-02-23 07:59:09  INFO        ADANIPOWER: 718 rows | positive rate = 29.2%
+2026-02-23 07:59:09  ERROR     Training failed for ADANIPOWER: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:09  INFO      Training AMBUJACEM...
+2026-02-23 07:59:10  INFO        AMBUJACEM: 718 rows | positive rate = 13.4%
+2026-02-23 07:59:11  ERROR     Training failed for AMBUJACEM: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:11  INFO      Training APOLLOHOSP...
+2026-02-23 07:59:11  INFO        APOLLOHOSP: 718 rows | positive rate = 7.8%
+2026-02-23 07:59:12  ERROR     Training failed for APOLLOHOSP: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:12  INFO      Training ASIANPAINT...
+2026-02-23 07:59:13  INFO        ASIANPAINT: 718 rows | positive rate = 4.3%
+2026-02-23 07:59:14  ERROR     Training failed for ASIANPAINT: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:14  INFO      Training DMART...
+2026-02-23 07:59:14  INFO        DMART: 717 rows | positive rate = 16.5%
+2026-02-23 07:59:15  ERROR     Training failed for DMART: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:15  INFO      Training AXISBANK...
+2026-02-23 07:59:15  INFO        AXISBANK: 718 rows | positive rate = 6.8%
+2026-02-23 07:59:16  ERROR     Training failed for AXISBANK: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:16  INFO      Training BAJAJ-AUTO...
+2026-02-23 07:59:17  INFO        BAJAJ-AUTO: 718 rows | positive rate = 18.0%
+2026-02-23 07:59:17  ERROR     Training failed for BAJAJ-AUTO: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:17  INFO      Training BAJFINANCE...
+2026-02-23 07:59:18  INFO        BAJFINANCE: 718 rows | positive rate = 13.1%
+2026-02-23 07:59:19  ERROR     Training failed for BAJFINANCE: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:19  INFO      Training BAJAJFINSV...
+2026-02-23 07:59:19  INFO        BAJAJFINSV: 718 rows | positive rate = 8.6%
+2026-02-23 07:59:20  ERROR     Training failed for BAJAJFINSV: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:20  INFO      Training BAJAJHLDNG...
+2026-02-23 07:59:21  INFO        BAJAJHLDNG: 718 rows | positive rate = 19.4%
+2026-02-23 07:59:22  ERROR     Training failed for BAJAJHLDNG: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:22  INFO      Training BANKBARODA...
+2026-02-23 07:59:22  INFO        BANKBARODA: 718 rows | positive rate = 16.4%
+2026-02-23 07:59:23  ERROR     Training failed for BANKBARODA: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:23  INFO      Training BEL...
+2026-02-23 07:59:23  INFO        BEL: 718 rows | positive rate = 24.8%
+2026-02-23 07:59:24  ERROR     Training failed for BEL: The 'cv' parameter of CalibratedClassifierCV must be an int in the range [2, inf), an object implementing 'split' and 'get_n_splits', an iterable or None. Got 'prefit' instead.
+2026-02-23 07:59:24  INFO      TRAINING COMPLETE
+2026-02-23 08:10:50  INFO      Access token found: /Users/deepu/Documents/finalstocks/access_token.txt
+2026-02-23 08:10:54  INFO      =======================================================
+2026-02-23 08:10:54  INFO      TRAINING STARTED
+2026-02-23 08:10:54  INFO      Building watchlist  [source='both']
+2026-02-23 08:10:54  INFO      Access token found: /Users/deepu/Documents/finalstocks/access_token.txt
+2026-02-23 08:10:55  INFO        Portfolio symbols (33): ['AADHARHFC', 'ALOKINDS', 'AWFIS', 'BAJAJHFL', 'DWARKESH', 'EPACK', 'FEDERALBNK', 'GAIL', 'GREENPOWER', 'HDFCBANK', 'IDEA', 'INDUSTOWER', 'IRFC', 'JPPOWER', 'LTF', 'M&M', 'MARKSANS', 'NBCC', 'PCBL', 'RECLTD', 'RENUKA', 'RPOWER', 'RVNL', 'SCILAL', 'SILVERIETF', 'SJVN', 'SOUTHBANK', 'SUZLON', 'TATASTEEL', 'TEJASNET', 'TMCV', 'TRIVENI', 'YESBANK']
+2026-02-23 08:10:55  INFO        NSE NIFTY100: fetched 101 constituents
+2026-02-23 08:10:55  INFO        Combined: 33 portfolio + 101 Nifty100 = 127 unique
+2026-02-23 08:10:55  INFO        Capping 127 → 50 stocks
+2026-02-23 08:10:55  INFO        Final watchlist: 50 stocks
+2026-02-23 08:10:55  INFO      Stocks to train: 50
+2026-02-23 08:10:55  INFO      Training AADHARHFC...
+2026-02-23 08:10:56  INFO        AADHARHFC: 418 rows | positive rate = 20.8%
+2026-02-23 08:10:57  INFO        Saved models/AADHARHFC_v1.pkl
+2026-02-23 08:10:57  INFO      Training ALOKINDS...
+2026-02-23 08:10:58  INFO        ALOKINDS: 718 rows | positive rate = 33.8%
+2026-02-23 08:10:59  INFO        Saved models/ALOKINDS_v1.pkl
+2026-02-23 08:10:59  INFO      Training AWFIS...
+2026-02-23 08:11:00  INFO        AWFIS: 408 rows | positive rate = 30.1%
+2026-02-23 08:11:01  INFO        Saved models/AWFIS_v1.pkl
+2026-02-23 08:11:01  INFO      Training BAJAJHFL...
+2026-02-23 08:11:01  INFO        BAJAJHFL: 334 rows | positive rate = 11.1%
+2026-02-23 08:11:01  ERROR     Training failed for BAJAJHFL: Requesting 5-fold cross-validation but provided less than 5 examples for at least one class.
+2026-02-23 08:11:01  INFO      Training DWARKESH...
+2026-02-23 08:11:02  INFO        DWARKESH: 718 rows | positive rate = 21.0%
+2026-02-23 08:11:03  INFO        Saved models/DWARKESH_v1.pkl
+2026-02-23 08:11:03  INFO      Training EPACK...
+2026-02-23 08:11:04  INFO        EPACK: 488 rows | positive rate = 37.5%
+2026-02-23 08:11:05  INFO        Saved models/EPACK_v1.pkl
+2026-02-23 08:11:05  INFO      Training FEDERALBNK...
+2026-02-23 08:11:05  INFO        FEDERALBNK: 718 rows | positive rate = 13.1%
+2026-02-23 08:11:07  INFO        Saved models/FEDERALBNK_v1.pkl
+2026-02-23 08:11:07  INFO      Training GAIL...
+2026-02-23 08:11:07  INFO        GAIL: 718 rows | positive rate = 17.1%
+2026-02-23 08:11:09  INFO        Saved models/GAIL_v1.pkl
+2026-02-23 08:11:09  INFO      Training GREENPOWER...
+2026-02-23 08:11:09  INFO        GREENPOWER: 718 rows | positive rate = 35.0%
+2026-02-23 08:11:11  INFO        Saved models/GREENPOWER_v1.pkl
+2026-02-23 08:11:11  INFO      Training HDFCBANK...
+2026-02-23 08:11:11  INFO        HDFCBANK: 718 rows | positive rate = 3.9%
+2026-02-23 08:11:13  INFO        Saved models/HDFCBANK_v1.pkl
+2026-02-23 08:11:13  INFO      Training IDEA...
+2026-02-23 08:11:13  INFO        IDEA: 718 rows | positive rate = 42.1%
+2026-02-23 08:11:14  INFO        Saved models/IDEA_v1.pkl
+2026-02-23 08:11:14  INFO      Training INDUSTOWER...
+2026-02-23 08:11:15  INFO        INDUSTOWER: 718 rows | positive rate = 28.8%
+2026-02-23 08:11:17  INFO        Saved models/INDUSTOWER_v1.pkl
+2026-02-23 08:11:17  INFO      Training IRFC...
+2026-02-23 08:11:17  INFO        IRFC: 718 rows | positive rate = 28.0%
+2026-02-23 08:11:19  INFO        Saved models/IRFC_v1.pkl
+2026-02-23 08:11:19  INFO      Training JPPOWER...
+2026-02-23 08:11:19  INFO        JPPOWER: 718 rows | positive rate = 37.5%
+2026-02-23 08:11:20  INFO        Saved models/JPPOWER_v1.pkl
+2026-02-23 08:11:20  INFO      Training LTF...
+2026-02-23 08:11:21  INFO        LTF: 718 rows | positive rate = 23.0%
+2026-02-23 08:11:22  INFO        Saved models/LTF_v1.pkl
+2026-02-23 08:11:22  INFO      Training M&M...
+2026-02-23 08:11:23  INFO        M&M: 718 rows | positive rate = 17.8%
+2026-02-23 08:11:24  INFO        Saved models/M&M_v1.pkl
+2026-02-23 08:11:24  INFO      Training MARKSANS...
+2026-02-23 08:11:25  INFO        MARKSANS: 718 rows | positive rate = 35.0%
+2026-02-23 08:11:26  INFO        Saved models/MARKSANS_v1.pkl
+2026-02-23 08:11:26  INFO      Training NBCC...
+2026-02-23 08:11:27  INFO        NBCC: 718 rows | positive rate = 35.2%
+2026-02-23 08:11:28  INFO        Saved models/NBCC_v1.pkl
+2026-02-23 08:11:28  INFO      Training PCBL...
+2026-02-23 08:11:29  INFO        PCBL: 717 rows | positive rate = 34.2%
+2026-02-23 08:11:30  INFO        Saved models/PCBL_v1.pkl
+2026-02-23 08:11:30  INFO      Training RECLTD...
+2026-02-23 08:11:31  INFO        RECLTD: 718 rows | positive rate = 30.2%
+2026-02-23 08:11:33  INFO        Saved models/RECLTD_v1.pkl
+2026-02-23 08:11:33  INFO      Training RENUKA...
+2026-02-23 08:11:33  INFO        RENUKA: 718 rows | positive rate = 22.0%
+2026-02-23 08:11:35  INFO        Saved models/RENUKA_v1.pkl
+2026-02-23 08:11:35  INFO      Training RPOWER...
+2026-02-23 08:11:35  INFO        RPOWER: 716 rows | positive rate = 40.6%
+2026-02-23 08:11:36  INFO        Saved models/RPOWER_v1.pkl
+2026-02-23 08:11:36  INFO      Training RVNL...
+2026-02-23 08:11:37  INFO        RVNL: 718 rows | positive rate = 34.7%
+2026-02-23 08:11:39  INFO        Saved models/RVNL_v1.pkl
+2026-02-23 08:11:39  INFO      Training SCILAL...
+2026-02-23 08:11:39  INFO        SCILAL: 449 rows | positive rate = 31.6%
+2026-02-23 08:11:40  INFO        Saved models/SCILAL_v1.pkl
+2026-02-23 08:11:40  INFO      Training SILVERIETF...
+2026-02-23 08:11:40  INFO        SILVERIETF: 698 rows | positive rate = 20.1%
+2026-02-23 08:11:42  INFO        Saved models/SILVERIETF_v1.pkl
+2026-02-23 08:11:42  INFO      Training SJVN...
+2026-02-23 08:11:42  INFO        SJVN: 718 rows | positive rate = 36.6%
+2026-02-23 08:11:44  INFO        Saved models/SJVN_v1.pkl
+2026-02-23 08:11:44  INFO      Training SOUTHBANK...
+2026-02-23 08:11:44  INFO        SOUTHBANK: 718 rows | positive rate = 27.6%
+2026-02-23 08:11:46  INFO        Saved models/SOUTHBANK_v1.pkl
+2026-02-23 08:11:46  INFO      Training SUZLON...
+2026-02-23 08:11:46  INFO        SUZLON: 718 rows | positive rate = 37.3%
+2026-02-23 08:11:48  INFO        Saved models/SUZLON_v1.pkl
+2026-02-23 08:11:48  INFO      Training TATASTEEL...
+2026-02-23 08:11:48  INFO        TATASTEEL: 718 rows | positive rate = 13.5%
+2026-02-23 08:11:50  INFO        Saved models/TATASTEEL_v1.pkl
+2026-02-23 08:11:50  INFO      Training TEJASNET...
+2026-02-23 08:11:51  INFO        TEJASNET: 718 rows | positive rate = 25.3%
+2026-02-23 08:11:53  INFO        Saved models/TEJASNET_v1.pkl
+2026-02-23 08:11:53  INFO      Training TMCV...
+2026-02-23 08:11:53  INFO        TMCV: 47 rows | positive rate = 68.1%
+2026-02-23 08:11:53  ERROR     Training failed for TMCV: Requesting 5-fold cross-validation but provided less than 5 examples for at least one class.
+2026-02-23 08:11:53  INFO      Training TRIVENI...
+2026-02-23 08:11:53  INFO        TRIVENI: 718 rows | positive rate = 28.0%
+2026-02-23 08:11:55  INFO        Saved models/TRIVENI_v1.pkl
+2026-02-23 08:11:55  INFO      Training YESBANK...
+2026-02-23 08:11:56  INFO        YESBANK: 718 rows | positive rate = 24.4%
+2026-02-23 08:11:57  INFO        Saved models/YESBANK_v1.pkl
+2026-02-23 08:11:57  INFO      Training ABB...
+2026-02-23 08:11:57  INFO        ABB: 717 rows | positive rate = 17.6%
+2026-02-23 08:11:59  INFO        Saved models/ABB_v1.pkl
+2026-02-23 08:11:59  INFO      Training ADANIENSOL...
+2026-02-23 08:12:00  INFO        ADANIENSOL: 594 rows | positive rate = 27.4%
+2026-02-23 08:12:01  INFO        Saved models/ADANIENSOL_v1.pkl
+2026-02-23 08:12:01  INFO      Training ADANIENT...
+2026-02-23 08:12:01  INFO        ADANIENT: 718 rows | positive rate = 17.7%
+2026-02-23 08:12:03  INFO        Saved models/ADANIENT_v1.pkl
+2026-02-23 08:12:03  INFO      Training ADANIGREEN...
+2026-02-23 08:12:03  INFO        ADANIGREEN: 718 rows | positive rate = 25.8%
+2026-02-23 08:12:05  INFO        Saved models/ADANIGREEN_v1.pkl
+2026-02-23 08:12:05  INFO      Training ADANIPORTS...
+2026-02-23 08:12:05  INFO        ADANIPORTS: 718 rows | positive rate = 18.5%
+2026-02-23 08:12:06  INFO        Saved models/ADANIPORTS_v1.pkl
+2026-02-23 08:12:06  INFO      Training ADANIPOWER...
+2026-02-23 08:12:07  INFO        ADANIPOWER: 718 rows | positive rate = 29.2%
+2026-02-23 08:12:08  INFO        Saved models/ADANIPOWER_v1.pkl
+2026-02-23 08:12:08  INFO      Training AMBUJACEM...
+2026-02-23 08:12:09  INFO        AMBUJACEM: 718 rows | positive rate = 13.4%
+2026-02-23 08:12:10  INFO        Saved models/AMBUJACEM_v1.pkl
+2026-02-23 08:12:10  INFO      Training APOLLOHOSP...
+2026-02-23 08:12:11  INFO        APOLLOHOSP: 718 rows | positive rate = 7.8%
+2026-02-23 08:12:12  INFO        Saved models/APOLLOHOSP_v1.pkl
+2026-02-23 08:12:12  INFO      Training ASIANPAINT...
+2026-02-23 08:12:16  INFO        ASIANPAINT: 718 rows | positive rate = 4.3%
+2026-02-23 08:12:18  INFO        Saved models/ASIANPAINT_v1.pkl
+2026-02-23 08:12:18  INFO      Training DMART...
+2026-02-23 08:12:22  INFO        DMART: 717 rows | positive rate = 16.5%
+2026-02-23 08:12:23  INFO        Saved models/DMART_v1.pkl
+2026-02-23 08:12:23  INFO      Training AXISBANK...
+2026-02-23 08:12:24  INFO        AXISBANK: 718 rows | positive rate = 6.8%
+2026-02-23 08:12:25  INFO        Saved models/AXISBANK_v1.pkl
+2026-02-23 08:12:25  INFO      Training BAJAJ-AUTO...
+2026-02-23 08:12:27  INFO        BAJAJ-AUTO: 718 rows | positive rate = 18.0%
+2026-02-23 08:12:28  INFO        Saved models/BAJAJ-AUTO_v1.pkl
+2026-02-23 08:12:28  INFO      Training BAJFINANCE...
+2026-02-23 08:12:30  INFO        BAJFINANCE: 718 rows | positive rate = 13.1%
+2026-02-23 08:12:31  INFO        Saved models/BAJFINANCE_v1.pkl
+2026-02-23 08:12:31  INFO      Training BAJAJFINSV...
+2026-02-23 08:12:33  INFO        BAJAJFINSV: 718 rows | positive rate = 8.6%
+2026-02-23 08:12:34  INFO        Saved models/BAJAJFINSV_v1.pkl
+2026-02-23 08:12:34  INFO      Training BAJAJHLDNG...
+2026-02-23 08:12:37  INFO        BAJAJHLDNG: 718 rows | positive rate = 19.4%
+2026-02-23 08:12:39  INFO        Saved models/BAJAJHLDNG_v1.pkl
+2026-02-23 08:12:39  INFO      Training BANKBARODA...
+2026-02-23 08:12:39  INFO        BANKBARODA: 718 rows | positive rate = 16.4%
+2026-02-23 08:12:41  INFO        Saved models/BANKBARODA_v1.pkl
+2026-02-23 08:12:41  INFO      Training BEL...
+2026-02-23 08:12:41  INFO        BEL: 718 rows | positive rate = 24.8%
+2026-02-23 08:12:42  INFO        Saved models/BEL_v1.pkl
+2026-02-23 08:12:42  INFO      TRAINING COMPLETE
+2026-02-23 08:18:03  INFO      Access token found: /Users/deepu/Documents/finalstocks/access_token.txt
+2026-02-23 08:18:06  INFO      =======================================================
+2026-02-23 08:18:06  INFO      PAPER TRADE SCAN
+2026-02-23 08:18:06  INFO      =======================================================
+2026-02-23 08:18:06  INFO      Building watchlist  [source='both']
+2026-02-23 08:18:06  INFO      Access token found: /Users/deepu/Documents/finalstocks/access_token.txt
+2026-02-23 08:18:06  INFO        Portfolio symbols (33): ['AADHARHFC', 'ALOKINDS', 'AWFIS', 'BAJAJHFL', 'DWARKESH', 'EPACK', 'FEDERALBNK', 'GAIL', 'GREENPOWER', 'HDFCBANK', 'IDEA', 'INDUSTOWER', 'IRFC', 'JPPOWER', 'LTF', 'M&M', 'MARKSANS', 'NBCC', 'PCBL', 'RECLTD', 'RENUKA', 'RPOWER', 'RVNL', 'SCILAL', 'SILVERIETF', 'SJVN', 'SOUTHBANK', 'SUZLON', 'TATASTEEL', 'TEJASNET', 'TMCV', 'TRIVENI', 'YESBANK']
+2026-02-23 08:18:07  INFO        NSE NIFTY100: fetched 101 constituents
+2026-02-23 08:18:07  INFO        Combined: 33 portfolio + 101 Nifty100 = 127 unique
+2026-02-23 08:18:07  INFO        Capping 127 → 50 stocks
+2026-02-23 08:18:07  INFO        Final watchlist: 50 stocks
+2026-02-23 08:18:07  INFO      Scanning 50 stocks
+2026-02-23 08:18:08  INFO        SKIP AADHARHFC: prob=6.03% | prob 6.03% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:08  INFO        SKIP ALOKINDS: prob=28.31% | prob 28.31% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:09  INFO        SKIP AWFIS: prob=59.13% | prob 59.13% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:09  WARNING   No model for BAJAJHFL — run Train first.
+2026-02-23 08:18:09  INFO        SKIP DWARKESH: prob=61.63% | bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:09  INFO        SKIP EPACK: prob=12.63% | prob 12.63% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:10  INFO        SKIP FEDERALBNK: prob=0.00% | prob 0.00% < threshold 60%; RSI 66.5 overbought (>65)
+2026-02-23 08:18:10  INFO        SKIP GAIL: prob=26.65% | prob 26.65% < threshold 60%; bearish trend (EMA20 < EMA50); RSI 81.6 overbought (>65)
+2026-02-23 08:18:10  INFO        SKIP GREENPOWER: prob=33.76% | prob 33.76% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:11  INFO        SKIP HDFCBANK: prob=3.20% | prob 3.20% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:11  INFO        SKIP IDEA: prob=34.41% | prob 34.41% < threshold 60%
+2026-02-23 08:18:11  INFO        SKIP INDUSTOWER: prob=4.40% | prob 4.40% < threshold 60%; RSI 78.6 overbought (>65)
+2026-02-23 08:18:12  INFO        SKIP IRFC: prob=32.57% | prob 32.57% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:12  INFO        SKIP JPPOWER: prob=32.30% | prob 32.30% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:12  INFO        SKIP LTF: prob=29.10% | prob 29.10% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:13  INFO        SKIP M&M: prob=14.29% | prob 14.29% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:13  INFO        SKIP MARKSANS: prob=46.12% | prob 46.12% < threshold 60%
+2026-02-23 08:18:13  INFO        SKIP NBCC: prob=26.88% | prob 26.88% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:14  INFO        SKIP PCBL: prob=50.00% | prob 50.00% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:14  INFO        SKIP RECLTD: prob=5.15% | prob 5.15% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:15  INFO        SKIP RENUKA: prob=34.83% | prob 34.83% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:15  INFO        SKIP RPOWER: prob=55.92% | prob 55.92% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:15  INFO        SKIP RVNL: prob=4.62% | prob 4.62% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:16  INFO        SKIP SCILAL: prob=45.20% | prob 45.20% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:16  INFO        SKIP SILVERIETF: prob=4.44% | prob 4.44% < threshold 60%
+2026-02-23 08:18:16  INFO        SKIP SJVN: prob=4.00% | prob 4.00% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:17  INFO        SKIP SOUTHBANK: prob=7.78% | prob 7.78% < threshold 60%; RSI 65.7 overbought (>65)
+2026-02-23 08:18:17  INFO        SKIP SUZLON: prob=15.83% | prob 15.83% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:17  INFO        SKIP TATASTEEL: prob=32.57% | prob 32.57% < threshold 60%; RSI 72.2 overbought (>65)
+2026-02-23 08:18:17  INFO        SKIP TEJASNET: prob=37.26% | prob 37.26% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:17  WARNING   No model for TMCV — run Train first.
+2026-02-23 08:18:18  INFO        SKIP TRIVENI: prob=20.44% | prob 20.44% < threshold 60%
+2026-02-23 08:18:18  INFO        SKIP YESBANK: prob=0.00% | prob 0.00% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:18  INFO        SKIP ABB: prob=8.29% | prob 8.29% < threshold 60%; RSI 73.0 overbought (>65)
+2026-02-23 08:18:19  INFO        SKIP ADANIENSOL: prob=28.08% | prob 28.08% < threshold 60%; RSI 68.2 overbought (>65)
+2026-02-23 08:18:19  INFO        SKIP ADANIENT: prob=3.36% | prob 3.36% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:19  INFO        SKIP ADANIGREEN: prob=12.59% | prob 12.59% < threshold 60%; bearish trend (EMA20 < EMA50); RSI 69.2 overbought (>65)
+2026-02-23 08:18:20  INFO        SKIP ADANIPORTS: prob=21.11% | prob 21.11% < threshold 60%; RSI 65.8 overbought (>65)
+2026-02-23 08:18:20  INFO        SKIP ADANIPOWER: prob=31.03% | prob 31.03% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:20  INFO        SKIP AMBUJACEM: prob=8.58% | prob 8.58% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:20  INFO        SKIP APOLLOHOSP: prob=2.35% | prob 2.35% < threshold 60%; RSI 91.4 overbought (>65)
+2026-02-23 08:18:21  INFO        SKIP ASIANPAINT: prob=0.00% | prob 0.00% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:21  INFO        SKIP DMART: prob=53.26% | prob 53.26% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:18:21  INFO        SKIP AXISBANK: prob=12.98% | prob 12.98% < threshold 60%
+2026-02-23 08:18:22  INFO        SKIP BAJAJ-AUTO: prob=2.86% | prob 2.86% < threshold 60%
+2026-02-23 08:18:22  INFO        SKIP BAJFINANCE: prob=9.72% | prob 9.72% < threshold 60%; RSI 81.4 overbought (>65)
+2026-02-23 08:18:22  INFO        SKIP BAJAJFINSV: prob=7.56% | prob 7.56% < threshold 60%; RSI 74.2 overbought (>65)
+2026-02-23 08:18:23  INFO        SKIP BAJAJHLDNG: prob=15.81% | prob 15.81% < threshold 60%; bearish trend (EMA20 < EMA50); RSI 67.2 overbought (>65)
+2026-02-23 08:18:23  INFO        SKIP BANKBARODA: prob=2.00% | prob 2.00% < threshold 60%; RSI 85.6 overbought (>65)
+2026-02-23 08:18:23  INFO        SKIP BEL: prob=15.35% | prob 15.35% < threshold 60%
+2026-02-23 08:23:26  INFO      Access token found: /Users/deepu/Documents/finalstocks/access_token.txt
+2026-02-23 08:23:32  INFO      =======================================================
+2026-02-23 08:23:32  INFO      PAPER TRADE SCAN
+2026-02-23 08:23:32  INFO      =======================================================
+2026-02-23 08:23:32  INFO      Building watchlist  [source='both']
+2026-02-23 08:23:32  INFO      Access token found: /Users/deepu/Documents/finalstocks/access_token.txt
+2026-02-23 08:23:32  INFO        Portfolio symbols (33): ['AADHARHFC', 'ALOKINDS', 'AWFIS', 'BAJAJHFL', 'DWARKESH', 'EPACK', 'FEDERALBNK', 'GAIL', 'GREENPOWER', 'HDFCBANK', 'IDEA', 'INDUSTOWER', 'IRFC', 'JPPOWER', 'LTF', 'M&M', 'MARKSANS', 'NBCC', 'PCBL', 'RECLTD', 'RENUKA', 'RPOWER', 'RVNL', 'SCILAL', 'SILVERIETF', 'SJVN', 'SOUTHBANK', 'SUZLON', 'TATASTEEL', 'TEJASNET', 'TMCV', 'TRIVENI', 'YESBANK']
+2026-02-23 08:23:33  INFO        NSE NIFTY100: fetched 101 constituents
+2026-02-23 08:23:33  INFO        Combined: 33 portfolio + 101 Nifty100 = 127 unique
+2026-02-23 08:23:33  INFO        Capping 127 → 50 stocks
+2026-02-23 08:23:33  INFO        Final watchlist: 50 stocks
+2026-02-23 08:23:33  INFO      Scanning 50 stocks
+2026-02-23 08:23:34  INFO        SKIP AADHARHFC: prob=6.03% | prob 6.03% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:34  INFO        SKIP ALOKINDS: prob=28.31% | prob 28.31% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:35  INFO        SKIP AWFIS: prob=59.13% | prob 59.13% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:35  WARNING   No model for BAJAJHFL — run Train first.
+2026-02-23 08:23:35  INFO        SKIP DWARKESH: prob=61.63% | bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:35  INFO        SKIP EPACK: prob=12.63% | prob 12.63% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:35  INFO        SKIP FEDERALBNK: prob=0.00% | prob 0.00% < threshold 60%; RSI 66.5 overbought (>65)
+2026-02-23 08:23:36  INFO        SKIP GAIL: prob=26.65% | prob 26.65% < threshold 60%; bearish trend (EMA20 < EMA50); RSI 81.6 overbought (>65)
+2026-02-23 08:23:36  INFO        SKIP GREENPOWER: prob=33.76% | prob 33.76% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:36  INFO        SKIP HDFCBANK: prob=3.20% | prob 3.20% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:37  INFO        SKIP IDEA: prob=34.41% | prob 34.41% < threshold 60%
+2026-02-23 08:23:37  INFO        SKIP INDUSTOWER: prob=4.40% | prob 4.40% < threshold 60%; RSI 78.6 overbought (>65)
+2026-02-23 08:23:37  INFO        SKIP IRFC: prob=32.57% | prob 32.57% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:37  INFO        SKIP JPPOWER: prob=32.30% | prob 32.30% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:38  INFO        SKIP LTF: prob=29.10% | prob 29.10% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:38  INFO        SKIP M&M: prob=14.29% | prob 14.29% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:38  INFO        SKIP MARKSANS: prob=46.12% | prob 46.12% < threshold 60%
+2026-02-23 08:23:39  INFO        SKIP NBCC: prob=26.88% | prob 26.88% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:39  INFO        SKIP PCBL: prob=50.00% | prob 50.00% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:39  INFO        SKIP RECLTD: prob=5.15% | prob 5.15% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:39  INFO        SKIP RENUKA: prob=34.83% | prob 34.83% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:41  INFO        SKIP RPOWER: prob=55.92% | prob 55.92% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:41  INFO        SKIP RVNL: prob=4.62% | prob 4.62% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:43  INFO        SKIP SCILAL: prob=45.20% | prob 45.20% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:44  INFO        SKIP SILVERIETF: prob=4.44% | prob 4.44% < threshold 60%
+2026-02-23 08:23:44  INFO        SKIP SJVN: prob=4.00% | prob 4.00% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:45  INFO        SKIP SOUTHBANK: prob=7.78% | prob 7.78% < threshold 60%; RSI 65.7 overbought (>65)
+2026-02-23 08:23:46  INFO        SKIP SUZLON: prob=15.83% | prob 15.83% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:50  INFO        SKIP TATASTEEL: prob=32.57% | prob 32.57% < threshold 60%; RSI 72.2 overbought (>65)
+2026-02-23 08:23:52  INFO        SKIP TEJASNET: prob=37.26% | prob 37.26% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:52  WARNING   No model for TMCV — run Train first.
+2026-02-23 08:23:54  INFO        SKIP TRIVENI: prob=20.44% | prob 20.44% < threshold 60%
+2026-02-23 08:23:54  INFO        SKIP YESBANK: prob=0.00% | prob 0.00% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:54  INFO        SKIP ABB: prob=8.29% | prob 8.29% < threshold 60%; RSI 73.0 overbought (>65)
+2026-02-23 08:23:55  INFO        SKIP ADANIENSOL: prob=28.08% | prob 28.08% < threshold 60%; RSI 68.2 overbought (>65)
+2026-02-23 08:23:57  INFO        SKIP ADANIENT: prob=3.36% | prob 3.36% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:23:58  INFO        SKIP ADANIGREEN: prob=12.59% | prob 12.59% < threshold 60%; bearish trend (EMA20 < EMA50); RSI 69.2 overbought (>65)
+2026-02-23 08:24:00  INFO        SKIP ADANIPORTS: prob=21.11% | prob 21.11% < threshold 60%; RSI 65.8 overbought (>65)
+2026-02-23 08:24:02  INFO        SKIP ADANIPOWER: prob=31.03% | prob 31.03% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:24:02  INFO        SKIP AMBUJACEM: prob=8.58% | prob 8.58% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:24:02  INFO        SKIP APOLLOHOSP: prob=2.35% | prob 2.35% < threshold 60%; RSI 91.4 overbought (>65)
+2026-02-23 08:24:02  INFO        SKIP ASIANPAINT: prob=0.00% | prob 0.00% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:24:03  INFO        SKIP DMART: prob=53.26% | prob 53.26% < threshold 60%; bearish trend (EMA20 < EMA50)
+2026-02-23 08:24:03  INFO        SKIP AXISBANK: prob=12.98% | prob 12.98% < threshold 60%
+2026-02-23 08:24:03  INFO        SKIP BAJAJ-AUTO: prob=2.86% | prob 2.86% < threshold 60%
+2026-02-23 08:24:04  INFO        SKIP BAJFINANCE: prob=9.72% | prob 9.72% < threshold 60%; RSI 81.4 overbought (>65)
+2026-02-23 08:24:07  INFO        SKIP BAJAJFINSV: prob=7.56% | prob 7.56% < threshold 60%; RSI 74.2 overbought (>65)
+2026-02-23 08:24:11  INFO        SKIP BAJAJHLDNG: prob=15.81% | prob 15.81% < threshold 60%; bearish trend (EMA20 < EMA50); RSI 67.2 overbought (>65)
+2026-02-23 08:24:13  INFO        SKIP BANKBARODA: prob=2.00% | prob 2.00% < threshold 60%; RSI 85.6 overbought (>65)
+2026-02-23 08:24:14  INFO        SKIP BEL: prob=15.35% | prob 15.35% < threshold 60%
