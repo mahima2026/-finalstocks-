@@ -110,7 +110,7 @@ BB_PERIOD = 20
 
 MIN_SWING_SCORE = 50
 SCAN_COUNT = 500
-MAX_WORKERS = 10
+MAX_WORKERS = 20
 
 MIN_PRICE = 20.0
 MIN_VOLUME_LAKH = 1.0
@@ -1666,6 +1666,10 @@ def calc_volume_momentum(df):
             vol_label = (
                 f"NEUTRAL 🟡 ({vol_trend_pct:+.1f}%/bar, {bull_confirm}/5 confirm)"
             )
+
+        # Truncate label to 70 chars to prevent column overflow
+        if len(vol_label) > 70:
+            vol_label = vol_label[:67] + "..."
 
         return {
             "vol_trend_pct": round(vol_trend_pct, 2),
@@ -3519,7 +3523,7 @@ def calc_quant_probability(score, det, ep, atr_pct, news_score=None, market_tren
 
     # ── OBV ───────────────────────────────────────────────────────────────
     obv = det.get("obv", "")
-    if obv and "CONFIRM" not in obv:
+    if obv and ("DIVERGE" in obv or "BEARISH" in obv):
         _add("OBV Divergence", -0.35)
 
     # ── Red candles ────────────────────────────────────────────────────────
