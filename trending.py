@@ -2789,6 +2789,46 @@ def find_swing_highs(df, lb=40, n=4):
     return sorted(set(highs))[:n] if highs else []
 
 
+def calc_atr_percentile(df, period=14, lookback_bars=50):
+    """ATR percentile rank vs history — higher = volatility regime expanded"""
+    atr_vals = _atr(df, period)
+    if len(atr_vals) < lookback_bars:
+        return 50.0  # default neutral
+    recent_atr = float(atr_vals.iloc[-1])
+    hist_atr = atr_vals.iloc[-lookback_bars:]
+    percentile = (hist_atr < recent_atr).sum() / len(hist_atr) * 100
+    return float(percentile)
+
+
+def calc_ichimoku(df):
+    """Ichimoku cloud signal — cloud above = bullish, cloud below = bearish"""
+    if len(df) < 52:
+        return "N/A", 0.0, 0.0
+    high9 = df["high"].tail(9).max()
+    low9 = df["low"].tail(9).min()
+    tenkan = (high9 + low9) / 2
+    high26 = df["high"].tail(26).max()
+    low26 = df["low"].tail(26).min()
+    kijun = (high26 + low26) / 2
+    senkou_a = (tenkan + kijun) / 2
+    high52 = df["high"].tail(52).max()
+    low52 = df["low"].tail(52).min()
+    senkou_b = (high52 + low52) / 2
+    cloud_top = max(senkou_a, senkou_b)
+    cloud_bot = min(senkou_a, senkou_b)
+    ltp = df["close"].iloc[-1]
+    if ltp > cloud_top:
+        signal = "ABOVE CLOUD 🟢"
+    elif ltp < cloud_bot:
+        signal = "BELOW CLOUD 🔴"
+    elif ltp > kijun:
+        signal = "IN CLOUD (above kijun) 🟡"
+    else:
+        signal = "IN CLOUD (below kijun) ⚠️"
+    cloud_width = cloud_top - cloud_bot
+    return signal, cloud_top, cloud_bot
+
+
 def fib_ext(sl, sh):
     d = sh - sl
     return {"f1272": sh + 0.272 * d, "f1618": sh + 0.618 * d, "f2618": sh + 1.618 * d}
@@ -2883,6 +2923,14 @@ def swing_score(df, quote, session):
     atr_pct = (atr_val / ltp) * 100 if ltp > 0 else 2.0
     d["atr_pct"] = round(atr_pct, 2)
     atr_scale = max(0.5, min(2.0, atr_pct / 2.0))
+
+    # ── New: ATR percentile & Ichimoku ──────────────────────────────────────
+    atr_percentile = calc_atr_percentile(df, 14, 50)
+    d["atr_percentile"] = round(atr_percentile, 1)
+    ichi_sig, ichi_top, ichi_bot = calc_ichimoku(df)
+    d["ichimoku"] = ichi_sig
+    d["ichimoku_cloud_top"] = round(ichi_top, 2) if isinstance(ichi_top, float) else 0
+    d["ichimoku_cloud_bot"] = round(ichi_bot, 2) if isinstance(ichi_bot, float) else 0
 
     # ── BLOCK 1: TREND (max 40) ─────────────────────────────────────────
     trend_sc = 0
@@ -3541,6 +3589,20 @@ def calc_quant_probability(score, det, ep, atr_pct, news_score=None, market_tren
         _add("R² Solid", +0.12)
     elif r2 < 0.30:
         _add("R² No Trend", -0.22)
+
+    # ── Ichimoku Cloud ───────────────────────────────────────────────────────
+    ichi = det.get("ichimoku", "")
+    if "ABOVE CLOUD" in ichi:
+        _add("Ichimoku Above Cloud", +0.20)
+    elif "below kijun" in ichi.lower():
+        _add("Ichimoku Below Cloud", -0.15)
+
+    # ── ATR Percentile (volatility regime) ────────────────────────────────────
+    atr_pctl = det.get("atr_percentile", 50)
+    if atr_pctl >= 75:
+        _add("ATR High (vol surge)", +0.12)
+    elif atr_pctl < 30:
+        _add("ATR Low (quiet)", -0.08)
 
     # ── News ───────────────────────────────────────────────────────────────
     if news_score is not None:

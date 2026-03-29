@@ -1,184 +1,60 @@
 {
   "buy_signals": {
-    "BANDHANBNK": {
-      "grade": "B",
-      "score": 85
-    },
-    "CUMMINSIND": {
-      "grade": "B",
-      "score": 84
-    },
-    "POWERINDIA": {
-      "grade": "B",
-      "score": 83
-    },
-    "DATAPATTNS": {
+    "ACMESOLAR": {
       "grade": "C",
-      "score": 82
-    },
-    "UNIONBANK": {
-      "grade": "B",
-      "score": 82
-    },
-    "BEL": {
-      "grade": "B",
-      "score": 81
-    },
-    "NATCOPHARM": {
-      "grade": "C",
-      "score": 81
-    },
-    "KEI": {
-      "grade": "B",
-      "score": 80
-    },
-    "POLYCAB": {
-      "grade": "B",
-      "score": 80
-    },
-    "FINCABLES": {
-      "grade": "C",
-      "score": 77
-    },
-    "APARINDS": {
-      "grade": "C",
-      "score": 76
-    },
-    "APOLLOHOSP": {
-      "grade": "C",
-      "score": 76
-    },
-    "GVT&D": {
-      "grade": "C",
-      "score": 76
-    },
-    "ONGC": {
-      "grade": "B",
-      "score": 76
-    },
-    "SUNPHARMA": {
-      "grade": "C",
-      "score": 75
-    },
-    "TORNTPOWER": {
-      "grade": "C",
-      "score": 75
-    },
-    "ASTRAL": {
-      "grade": "C",
-      "score": 74
+      "score": 79
     },
     "EMCURE": {
       "grade": "C",
-      "score": 74
+      "score": 76
     },
-    "KIMS": {
-      "grade": "C",
-      "score": 74
-    },
-    "TRIVENI": {
-      "grade": "C",
-      "score": 74
-    },
-    "AMBER": {
+    "AFFLE": {
       "grade": "C",
       "score": 73
     },
-    "JBCHEPHARM": {
+    "ATHERENERG": {
       "grade": "C",
       "score": 73
     },
-    "LUPIN": {
+    "HEG": {
       "grade": "C",
       "score": 73
     },
-    "NETWEB": {
-      "grade": "C",
-      "score": 73
-    },
-    "TORNTPHARM": {
-      "grade": "C",
-      "score": 73
-    },
-    "BHARATFORG": {
-      "grade": "C",
-      "score": 72
-    },
-    "SUPREMEIND": {
-      "grade": "C",
-      "score": 72
-    },
-    "SAILIFE": {
-      "grade": "C",
-      "score": 71
-    },
-    "ENRIN": {
+    "APARINDS": {
       "grade": "C",
       "score": 70
     },
-    "GESHIP": {
-      "grade": "C",
-      "score": 70
-    },
-    "OIL": {
-      "grade": "C",
-      "score": 70
-    },
-    "TIINDIA": {
+    "INOXINDIA": {
       "grade": "C",
       "score": 70
     }
   },
   "watch_signals": {
-    "ASTERDM": {
-      "grade": "C",
-      "score": 69
-    },
-    "CHENNPETRO": {
-      "grade": "C",
-      "score": 69
-    },
-    "IDBI": {
-      "grade": "C",
-      "score": 69
-    },
-    "J&KBANK": {
-      "grade": "C",
-      "score": 69
-    },
-    "SOLARINDS": {
-      "grade": "C",
-      "score": 69
-    },
-    "VTL": {
-      "grade": "C",
-      "score": 69
-    },
-    "ZENTEC": {
-      "grade": "C",
-      "score": 69
-    },
-    "COALINDIA": {
+    "IPCALAB": {
       "grade": "C",
       "score": 67
     },
-    "ABB": {
+    "PREMIERENE": {
       "grade": "C",
-      "score": 66
+      "score": 67
     },
-    "ANANDRATHI": {
-      "grade": "C",
-      "score": 66
-    },
-    "DRREDDY": {
-      "grade": "C",
-      "score": 66
-    },
-    "CGPOWER": {
+    "AUROPHARMA": {
       "grade": "C",
       "score": 64
     },
-    "INDIANB": {
+    "KARURVYSYA": {
+      "grade": "C",
+      "score": 64
+    },
+    "OFSS": {
+      "grade": "C",
+      "score": 64
+    },
+    "ONGC": {
+      "grade": "C",
+      "score": 64
+    },
+    "WAAREEENER": {
       "grade": "C",
       "score": 63
     },
@@ -186,243 +62,242 @@
       "grade": "C",
       "score": 62
     },
-    "GRAPHITE": {
+    "GRANULES": {
       "grade": "C",
       "score": 62
     },
-    "MARICO": {
-      "grade": "C",
-      "score": 62
-    },
-    "SARDAEN": {
-      "grade": "C",
-      "score": 62
-    },
-    "RRKABEL": {
-      "grade": "C",
-      "score": 62
-    },
-    "VEDL": {
-      "grade": "C",
-      "score": 62
-    },
-    "SUNTV": {
+    "ADANIPOWER": {
       "grade": "C",
       "score": 61
     },
-    "KIRLOSENG": {
+    "BALRAMCHIN": {
+      "grade": "C",
+      "score": 61
+    },
+    "MAHSEAMLES": {
+      "grade": "C",
+      "score": 61
+    },
+    "SUNPHARMA": {
+      "grade": "C",
+      "score": 61
+    },
+    "ASTERDM": {
       "grade": "C",
       "score": 60
     },
-    "MAHABANK": {
+    "KSB": {
+      "grade": "C",
+      "score": 60
+    },
+    "GESHIP": {
       "grade": "C",
       "score": 59
     },
-    "LAURUSLABS": {
-      "grade": "C",
-      "score": 58
-    },
-    "SIEMENS": {
+    "TRIVENI": {
       "grade": "C",
       "score": 58
     }
   },
   "alerted_buys": [
-    "AMBER",
-    "JINDALSTEL",
-    "BANDHANBNK",
-    "PETRONET",
-    "THELEELA",
-    "MANAPPURAM",
-    "INDUSTOWER",
-    "JBCHEPHARM",
-    "NETWEB",
-    "SUPREMEIND",
-    "GVT&D",
-    "VEDL",
-    "FINPIPE",
-    "HDFCAMC",
-    "NAM-INDIA",
-    "ADANIENSOL",
-    "RHIM",
-    "INDIANB",
-    "ENRIN",
-    "CGPOWER",
-    "TORNTPHARM",
-    "NAVA",
-    "NYKAA",
-    "MINDACORP",
-    "WELSPUNLIV",
-    "DELHIVERY",
-    "BANKBARODA",
-    "ANANDRATHI",
-    "WHIRLPOOL",
-    "TATAPOWER",
-    "SARDAEN",
-    "BHARATFORG",
-    "SBIN",
-    "LAURUSLABS",
-    "LTF",
-    "ASTERDM",
-    "SOBHA",
-    "SIEMENS",
-    "BIOCON",
-    "BAJAJ-AUTO",
-    "POWERGRID",
-    "SCI",
-    "MEDANTA",
-    "GLENMARK",
-    "MAHABANK",
-    "COLPAL",
-    "MRPL",
-    "INDUSINDBK",
-    "ATHERENERG",
-    "TITAN",
-    "APARINDS",
-    "FINCABLES",
-    "MFSL",
-    "MANKIND",
-    "ADANIPORTS",
-    "TMPV",
-    "RRKABEL",
-    "AJANTPHARM",
-    "KAJARIACER",
-    "HEG",
-    "DATAPATTNS",
-    "LTFOODS",
-    "GAIL",
-    "HYUNDAI",
-    "AKUMS",
-    "CROMPTON",
-    "GICRE",
-    "MAXHEALTH",
-    "ASHOKLEY",
-    "TVSMOTOR",
-    "SAIL",
-    "SBILIFE",
-    "AXISBANK",
-    "UNITDSPR",
-    "SCHAEFFLER",
-    "POLYCAB",
-    "NMDC",
-    "WELCORP",
-    "ENGINERSIN",
-    "UNIONBANK",
-    "CUMMINSIND",
-    "TATACOMM",
-    "BRITANNIA",
-    "IGIL",
-    "MAHSEAMLES",
-    "EICHERMOT",
-    "GPIL",
-    "RBLBANK",
-    "SUNTV",
-    "ICICIGI",
-    "CCL",
-    "UBL",
-    "AUROPHARMA",
-    "RKFORGE",
-    "HONASA",
-    "HFCL",
-    "TARIL",
-    "PFC",
-    "CUB",
-    "ICICIPRULI",
-    "IOC",
-    "SHRIRAMFIN",
-    "ABFRL",
-    "NLCINDIA",
-    "IPCALAB",
-    "LICI",
-    "LUPIN",
-    "NH",
-    "DABUR",
-    "ENDURANCE",
-    "TATAINVEST",
     "BAJAJFINSV",
-    "SONACOMS",
-    "KEI",
-    "KPIL",
-    "DRREDDY",
-    "TEJASNET",
-    "PIDILITIND",
-    "SUNPHARMA",
-    "BHEL",
-    "ONGC",
-    "LT",
-    "AEGISLOG",
-    "KARURVYSYA",
-    "FORCEMOT",
-    "CHOLAFIN",
-    "TRIVENI",
-    "POONAWALLA",
-    "NTPC",
+    "BAJAJ-AUTO",
+    "KAJARIACER",
+    "UNITDSPR",
+    "ENGINERSIN",
+    "CUB",
+    "MRPL",
+    "SUNTV",
+    "ENRIN",
+    "LUPIN",
+    "ABFRL",
     "ABB",
-    "APLAPOLLO",
-    "BEL",
-    "ELGIEQUIP",
-    "BALRAMCHIN",
-    "VOLTAS",
-    "HAVELLS",
-    "CENTRALBK",
-    "DIVISLAB",
-    "HINDZINC",
-    "KIRLOSENG",
+    "LT",
     "THERMAX",
-    "MOTHERSON",
-    "BPCL",
-    "GESHIP",
-    "TIINDIA",
-    "SYRMA",
-    "ASTRAL",
-    "GODREJAGRO",
-    "NAVINFLUOR",
-    "EMCURE",
-    "KIMS",
-    "FEDERALBNK",
-    "SAMMAANCAP",
-    "REDINGTON",
-    "VTL",
-    "MGL",
-    "MARICO",
-    "GRANULES",
-    "TECHNOE",
-    "FORTIS",
-    "TORNTPOWER",
-    "JSWCEMENT",
-    "HEROMOTOCO",
-    "MCX",
-    "NESTLEIND",
-    "ABSLAMC",
     "AARTIIND",
-    "APOLLOHOSP",
-    "IDBI",
-    "POWERINDIA",
-    "HSCL",
-    "OIL",
-    "GMRAIRPORT",
-    "JSWSTEEL",
+    "AXISBANK",
     "KSB",
-    "BANKINDIA",
-    "CHENNPETRO",
-    "GRAPHITE",
-    "SCHNEIDER",
-    "BLUESTARCO",
-    "NATCOPHARM",
-    "PGEL",
-    "BAJFINANCE",
-    "SAILIFE",
-    "J&KBANK",
+    "JSWSTEEL",
+    "HEG",
+    "HYUNDAI",
+    "MINDACORP",
+    "THELEELA",
+    "KIRLOSENG",
+    "SUPREMEIND",
+    "ELGIEQUIP",
+    "IPCALAB",
+    "MAXHEALTH",
+    "TRIVENI",
+    "MEDANTA",
+    "MFSL",
+    "TVSMOTOR",
+    "MARICO",
     "ABCAPITAL",
-    "PNB",
+    "ONGC",
+    "NAM-INDIA",
+    "PGEL",
+    "TATAPOWER",
+    "GMRAIRPORT",
+    "VEDL",
+    "NLCINDIA",
+    "EMCURE",
+    "CHENNPETRO",
+    "NATCOPHARM",
+    "ASTRAL",
+    "DABUR",
+    "CENTRALBK",
+    "HONASA",
+    "MANAPPURAM",
+    "ASTERDM",
+    "TATAINVEST",
+    "HFCL",
+    "BEL",
+    "SAILIFE",
+    "ACMESOLAR",
+    "VOLTAS",
+    "WELCORP",
+    "MANKIND",
+    "COLPAL",
     "CANBK",
+    "HDFCAMC",
+    "PFC",
+    "TMPV",
+    "KPIL",
+    "PETRONET",
+    "AMBER",
+    "TEJASNET",
+    "SONACOMS",
+    "BANKINDIA",
+    "SOBHA",
+    "RRKABEL",
+    "POWERINDIA",
+    "FINPIPE",
+    "WELSPUNLIV",
+    "TORNTPOWER",
+    "INDIANB",
+    "SAIL",
+    "SUNPHARMA",
+    "NAVINFLUOR",
+    "KEI",
+    "TECHNOE",
+    "NESTLEIND",
+    "BAJFINANCE",
+    "HEROMOTOCO",
+    "BANKBARODA",
+    "WHIRLPOOL",
+    "AEGISLOG",
+    "BIOCON",
+    "POWERGRID",
+    "SAMMAANCAP",
+    "NH",
+    "UBL",
+    "CGPOWER",
+    "ADANIPORTS",
+    "SCHNEIDER",
+    "JINDALSTEL",
+    "APOLLOHOSP",
+    "JSWCEMENT",
+    "HAVELLS",
+    "ANANDRATHI",
+    "HINDZINC",
+    "SBIN",
+    "RBLBANK",
     "PCBL",
+    "LTFOODS",
+    "BPCL",
+    "KIMS",
+    "DIVISLAB",
+    "SOLARINDS",
+    "ATHERENERG",
+    "IDBI",
+    "NTPC",
+    "SARDAEN",
+    "ICICIPRULI",
+    "DELHIVERY",
+    "SBILIFE",
+    "AKUMS",
+    "GRAPHITE",
+    "JBCHEPHARM",
+    "CROMPTON",
+    "POLYCAB",
     "TATASTEEL",
-    "SOLARINDS"
+    "RHIM",
+    "TATACOMM",
+    "BHARATFORG",
+    "SCHAEFFLER",
+    "MGL",
+    "MAHSEAMLES",
+    "SCI",
+    "PIDILITIND",
+    "RKFORGE",
+    "HSCL",
+    "PNB",
+    "CCL",
+    "BHEL",
+    "CUMMINSIND",
+    "ASHOKLEY",
+    "ICICIGI",
+    "TIINDIA",
+    "ABSLAMC",
+    "GODREJAGRO",
+    "BLUESTARCO",
+    "FORCEMOT",
+    "TITAN",
+    "POONAWALLA",
+    "INDUSINDBK",
+    "NMDC",
+    "GAIL",
+    "UNIONBANK",
+    "INOXINDIA",
+    "BANDHANBNK",
+    "DATAPATTNS",
+    "TORNTPHARM",
+    "IGIL",
+    "GPIL",
+    "EICHERMOT",
+    "VTL",
+    "OIL",
+    "GESHIP",
+    "LAURUSLABS",
+    "IOC",
+    "J&KBANK",
+    "ADANIENSOL",
+    "AFFLE",
+    "CHOLAFIN",
+    "KARURVYSYA",
+    "MAHABANK",
+    "INDUSTOWER",
+    "SIEMENS",
+    "GICRE",
+    "TARIL",
+    "APLAPOLLO",
+    "GVT&D",
+    "LICI",
+    "BALRAMCHIN",
+    "MOTHERSON",
+    "SYRMA",
+    "REDINGTON",
+    "FEDERALBNK",
+    "BRITANNIA",
+    "FORTIS",
+    "NYKAA",
+    "AJANTPHARM",
+    "LTF",
+    "GRANULES",
+    "MCX",
+    "APARINDS",
+    "GLENMARK",
+    "DRREDDY",
+    "FINCABLES",
+    "AUROPHARMA",
+    "NETWEB",
+    "NAVA",
+    "ENDURANCE",
+    "SHRIRAMFIN"
   ],
   "last_market_trend": "BEARISH",
-  "scan_count": 41,
-  "last_scan_time": "2026-03-04T10:13:49.694410",
+  "scan_count": 42,
+  "last_scan_time": "2026-03-29T16:33:29.027245",
   "alerted_buys_ts": {
     "REDINGTON": "2026-03-02T09:04:31.688821",
     "BIOCON": "2026-03-02T09:44:09.875909",
@@ -488,6 +363,9 @@
     "EICHERMOT": "2026-03-02T14:27:28.065274",
     "NTPC": "2026-03-02T14:27:28.065274",
     "THERMAX": "2026-03-02T14:57:47.046535",
-    "EMCURE": "2026-03-04T10:13:49.694410"
+    "EMCURE": "2026-03-04T10:13:49.694410",
+    "ACMESOLAR": "2026-03-29T16:33:29.027245",
+    "AFFLE": "2026-03-29T16:33:29.027245",
+    "INOXINDIA": "2026-03-29T16:33:29.027245"
   }
 }
