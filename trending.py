@@ -211,7 +211,7 @@ class _C:
 
 
 C = _C
-_W = 80
+_W = 124
 
 TREND_ICON: dict = {"BULLISH": "🟢", "NEUTRAL": "🟡", "BEARISH": "🔴", "UNKNOWN": "⚪"}
 SESSION_LABEL: dict = {
@@ -1647,25 +1647,19 @@ def calc_volume_momentum(df):
 
         # ── 6. Label ────────────────────────────────────────────────────
         if vol_diverge:
-            vol_label = f"DIVERGE ⚠️ (price↑ vol↓ trend {vol_trend_pct:+.1f}%/bar)"
+            vol_label = f"DIVERGE ⚠️ (price↑ vol↓ {vol_trend_pct:+.1f}%/bar)"
         elif vol_trend_pct > 8 and bull_confirm >= 3:
-            vol_label = f"TRENDING UP 🚀 (+{vol_trend_pct:.1f}%/bar, {bull_confirm}/5 confirm, {streak}d streak)"
+            vol_label = f"TRENDING UP 🚀 (+{vol_trend_pct:.1f}%/bar, {bull_confirm}/5c, {streak}d)"
         elif vol_trend_pct > 3 and bull_confirm >= 2:
-            vol_label = (
-                f"EXPANDING ✅ (+{vol_trend_pct:.1f}%/bar, {bull_confirm}/5 confirm)"
-            )
+            vol_label = f"EXPANDING ✅ (+{vol_trend_pct:.1f}%/bar, {bull_confirm}/5c)"
         elif streak >= 3:
-            vol_label = (
-                f"ACCUMULATING ✅ ({streak}d above avg, {bull_confirm}/5 confirm)"
-            )
+            vol_label = f"ACCUMULATING ✅ ({streak}d streak, {bull_confirm}/5c)"
         elif bull_confirm >= 3:
             vol_label = f"PRICE-VOL CONFIRM ✅ ({bull_confirm}/5 bars)"
         elif vol_trend_pct < -5:
             vol_label = f"CONTRACTING ❌ ({vol_trend_pct:+.1f}%/bar)"
         else:
-            vol_label = (
-                f"NEUTRAL 🟡 ({vol_trend_pct:+.1f}%/bar, {bull_confirm}/5 confirm)"
-            )
+            vol_label = f"NEUTRAL 🟡 ({vol_trend_pct:+.1f}%/bar, {bull_confirm}/5c)"
 
         # Truncate label to 70 chars to prevent column overflow
         if len(vol_label) > 70:
@@ -4182,33 +4176,33 @@ def show_top5_detail(results, n=5):
                 r.get("sector", ""),
             ]
         )
-    print(
-        tabulate(
-            tbl_rows,
-            headers=[
-                "Stock",
-                "LTP",
-                "Chg%",
-                "Score",
-                "Grade",
-                "P(Win)",
-                "EV",
-                "EV Quality",
-                "Entry",
-                "SL",
-                "T1",
-                "RR1",
-                "Sector",
-            ],
-            tablefmt="rounded_outline",
-            numalign="right",
-            stralign="left",
-        )
+    tbl_str = tabulate(
+        tbl_rows,
+        headers=[
+            "Stock",
+            "LTP",
+            "Chg%",
+            "Score",
+            "Grade",
+            "P(Win)",
+            "EV",
+            "EV Quality",
+            "Entry",
+            "SL",
+            "T1",
+            "RR1",
+            "Sector",
+        ],
+        tablefmt="rounded_outline",
+        numalign="right",
+        stralign="left",
     )
+    tbl_w = len(tbl_str.split("\n")[0]) if tbl_str else _W
+    print(tbl_str)
     print(
         f"\n  {_c('✅ Deep analysis complete — verify with fresh EOD data before entry.', C.GRY)}"
     )
-    print(_c("═" * _W, C.GOLD) + "\n")
+    print(_c("═" * tbl_w, C.GOLD) + "\n")
 
 
 # ═══════════════════════════════════════════════════════════════════════════
